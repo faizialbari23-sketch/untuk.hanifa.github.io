@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Ulang Tahun Sayang! ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+            color: #4a4a4a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(251, 111, 146, 0.3);
+            text-align: center;
+            max-width: 450px;
+            width: 100%;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #ff8fab;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #fb6f92;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .nickname {
+            color: #ff8fab;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .letter-box {
+            background: #fff0f3;
+            padding: 20px;
+            border-radius: 15px;
+            border-left: 5px solid #fb6f92;
+            text-align: left;
+            margin-bottom: 25px;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .btn {
+            background-color: #fb6f92;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(251, 111, 146, 0.4);
+        }
+
+        .btn:hover {
+            background-color: #ff5c8a;
+            transform: translateY(-2px);
+        }
+
+        /* Efek Animasi Muncul */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Hiasan Hati Kecil */
+        .hearts {
+            font-size: 24px;
+            color: #fb6f92;
+            margin-bottom: 10px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="hearts">💖✨🎉</div>
+        
+        <!-- Foto Pacar (Ganti URL gambar ini nanti) -->
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400" alt="Foto Pacar" class="profile-img">
+        
+        <h1>Selamat Ulang Tahun!</h1>
+        <div class="nickname">Untuk Sayangku ❤️</div>
+        
+        <!-- Surat Romantis -->
+        <div class="letter-box">
+            <p>Selamat ulang tahun yang ke-[Umur]! 🎂</p>
+            <br>
+            <p>Di hari yang spesial ini, aku cuma mau bilang terima kasih udah hadir dan mewarnai hidupku. Kamu adalah hal terbaik yang pernah terjadi sama aku. Semoga di umur yang baru ini kamu selalu sehat, bahagia, dan semua impianmu bisa tercapai.</p>
+            <br>
+            <p>Aku akan selalu ada di sini buat dukung kamu. <i>I love you so much!</i> 😘</p>
+        </div>
+
+        <!-- Tombol Kejutan ke WhatsApp -->
+        <!-- Ganti nomor HP di bawah dengan nomor kamu sendiri -->
+        <button class="btn" onclick="kirimPesan()">Klik untuk Pelukan! 🤗</button>
+    </div>
+
+    <script>
+        function kirimPesan() {
+            // Mengarahkan pacar ke WhatsApp kamu dengan pesan otomatis
+            const nomorWa = "6281234567890"; // Ganti dengan nomor WA kamu (awali dengan 62)
+            const pesan = encodeURIComponent("Makasih banyak sayang buat websitenya! Aku suka bangeeettt.. ❤️🥰");
+            window.open(`https://wa.me/${nomorWa}?text=${pesan}`, '_blank');
+        }
+    </script>
+
+</body>
+</html>
